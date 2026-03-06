@@ -1,0 +1,10 @@
+# DTIC Military Thesis Downloader configuration
+output_dir: output
+database_path: theses.db
+download_concurrency: 5
+rate_limit_delay: 1.5
+user_agent: "DTICThesisCollector/1.0 (research)"
+max_retries: 3
+retry_backoff: 2.0
+log_level: INFO
+request_timeout: 30
